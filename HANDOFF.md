@@ -1,6 +1,6 @@
 # Handoff: Aggie Course Scout
 
-Status: complete, tested, deployed, and tagged. Built 2026-11-22.
+Status: complete, tested, deployed, and tagged. Core built 2026-11-22. Report appendices updated 2026-12-01. See [the final audit](FINAL-AUDIT.md) for the report checks and deployment.
 
 ## URLs
 
@@ -18,7 +18,7 @@ Status: complete, tested, deployed, and tagged. Built 2026-11-22.
 | Data checkpoint, 1 page | checkpoints/CSCE470_Project_Data_Carlos_Luna-Pena.pdf |
 | UI checkpoint, 2 pages | checkpoints/CSCE470_Project_UI_Carlos_Luna-Pena.pdf |
 | Core release notes | docs/RELEASE-v0.2-core.md |
-| Report PDF, 7 pages | docs/report.pdf |
+| Report PDF, 10 pages | docs/report.pdf |
 | Slides with notes, 10 pages | slides/CSCE470_Project_Slides_Carlos_Luna-Pena.pdf |
 | Screenshots | web/assets/screenshots/ |
 | Tests | tests/ |
@@ -31,7 +31,7 @@ Status: complete, tested, deployed, and tagged. Built 2026-11-22.
 ```
 e16567db30e1aef9770dd3399792ece696c4e321fbda333cce8a508051196206  data/processed/courses.jsonl
 4be7bf684c58383dbfbf6641f4b40fee2e3247aa699c148ad35a1c2f25d8c49b  web/data/index.json.gz
-ac165612cece74935bea0f8289015db14d8ae9a716462be79517b75928a5df1f  docs/report.pdf
+ad7ebb85f18c908e5d936bbd9c2b05a8192dc5bea780f6303843fc1e9e154172  docs/report.pdf
 d037d073c9ae60439cf4dd44d029615b73ca0066d96b66195ad427159311f4fe  checkpoints/CSCE470_Project_Proposal_Carlos_Luna-Pena.pdf
 886cbd355f2d50d07ad386c341e6f38af4ff3d48d4ed2fb807e1fa3dd933eaa5  checkpoints/CSCE470_Project_Data_Carlos_Luna-Pena.pdf
 f9f86f1cc0b8db2f7321da0de029e22944ba691acd3cf211f85631cb6c25d74b  checkpoints/CSCE470_Project_UI_Carlos_Luna-Pena.pdf
@@ -77,7 +77,7 @@ Late UI checkpoint, two pages with desktop, mobile, and detail screenshots. The 
 
 ## Canvas: final submission
 
-Final submission for Aggie Course Scout, a solo BM25F search engine over 10,277 public TAMU catalog records. Live site: https://clmoon2.github.io/aggie-course-scout/. Report: https://clmoon2.github.io/aggie-course-scout/report.html. Repo: https://github.com/clmoon2/aggie-course-scout. The project includes the crawl and manifest, a four-field index, a browser query layer, a static UI, 25 queries with 516 pooled judgments, two baselines, eight conditions, a 7-page report, a 10-slide deck with notes, and 47 passing tests. With matching terms BM25F gets NDCG@10 0.801 against 0.725 for flat BM25; title-only beats full. Browser latency is p50 12.0 ms and p95 24.2 ms. Report PDF: docs/report.pdf. Slides: slides/CSCE470_Project_Slides_Carlos_Luna-Pena.pdf. Everything is public and logged out.
+Final submission for Aggie Course Scout, a solo BM25F search engine over 10,277 public TAMU catalog records. Live site: https://clmoon2.github.io/aggie-course-scout/. Report: https://clmoon2.github.io/aggie-course-scout/report.html. Repo: https://github.com/clmoon2/aggie-course-scout. The project includes the crawl and manifest, a four-field index, a browser query layer, a static UI, 25 queries with 516 pooled judgments, two baselines, eight conditions, a 10-page report, a 10-slide deck with notes, and 47 passing tests. With matching terms BM25F gets NDCG@10 0.801 against 0.725 for flat BM25; title-only beats full. Browser latency is p50 12.0 ms and p95 24.2 ms. Report PDF: docs/report.pdf. Slides: slides/CSCE470_Project_Slides_Carlos_Luna-Pena.pdf. Everything is public and logged out.
 
 ## Known limits
 
