@@ -18,6 +18,17 @@ December 1, 2026. The [instructor announcement](https://canvas.tamu.edu/courses/
 - `.venv/bin/python -m pytest tests/ -q` passed all 47 tests in 37.87 seconds. `git diff --check` passed for the release files. The evaluation inputs, metrics and slide deck match the baseline commit.
 - No Canvas submission was made during this update.
 
+## Published report
+
+[Pages workflow 46779364754](https://github.com/clmoon2/aggie-course-scout/actions/runs/46779364754) passed both test and deploy jobs for report commit `ab01e106adb083e4fd6dd48fb81e943592edbe59`. At 6:34 p.m. Central on December 1, unauthenticated downloads from the public URLs returned HTTP 200.
+
+| Published artifact | Bytes | Comparison |
+|---|---:|---|
+| [Report HTML](https://clmoon2.github.io/aggie-course-scout/report.html) | 56,324 | Identical to the committed and local `web/report.html` |
+| [Report PDF](https://clmoon2.github.io/aggie-course-scout/report.pdf) | 366,326 | Identical to the committed and local `web/report.pdf` and to `docs/report.pdf`. The downloaded copy opened with 10 pages. |
+
+The [published presentation PDF](https://raw.githubusercontent.com/clmoon2/aggie-course-scout/ab01e106adb083e4fd6dd48fb81e943592edbe59/slides/CSCE470_Project_Slides_Carlos_Luna-Pena.pdf) also downloaded byte-identically and opened with 10 pages.
+
 ## SHA-256
 
 ```text
